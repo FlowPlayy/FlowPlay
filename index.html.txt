@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>FlowPlay - TV, Streaming e IA para Brasileiros na Georgia e EUA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="TV brasileira, streaming, música, games e inteligência artificial para brasileiros que moram na Georgia e em outros estados dos EUA. Atendimento em português via WhatsApp.">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="container hero">
+    <div class="hero-text">
+      <div class="badge">🇧🇷 Brasileiros na Georgia e em todo os EUA</div>
+      <h1>TV, Streaming e <span class="highlight">IA</span> como se você ainda estivesse no Brasil.</h1>
+      <p>Assista canais brasileiros, filmes, séries e esportes ao vivo, escute suas músicas favoritas e use as melhores IAs do mundo – tudo em um só lugar, com suporte em português e pagamento facilitado para quem mora nos Estados Unidos.</p>
+      <div class="cta-row">
+        <a class="btn-main" href="https://wa.me/message/5RENBQQEMGWTH1" target="_blank" rel="noopener">Quero falar no WhatsApp</a>
+        <a class="btn-outline" href="#planos">Ver planos e preços</a>
+      </div>
+      <div class="trust-strip">
+        <span>Atendimento rápido • Acesso imediato • Clientes na Georgia e em vários estados</span>
+        <div class="flags">
+          <span class="flag-pill">🇧🇷 Conteúdo em português</span>
+          <span class="flag-pill">🇺🇸 Suporte no seu horário</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-img">
+      <!-- troque pelo seu banner em WebP -->
+      <img src="flowplay_banner_realista.webp" alt="FlowPlay - TV, Streaming e IA" loading="lazy" />
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <h2 class="section-title">Apps que você já conhece, em um só lugar</h2>
+    <p class="section-sub">Logins confiáveis, imagem estável e todos os serviços que o brasileiro ama, direto na sua TV, celular, tablet ou computador.</p>
+    <div class="logos-grid">
+      <!-- troque pelas logos reais dos apps -->
+      <div class="logo-card"><img src="logo-iptv.webp" alt="IPTV Premium" loading="lazy" /></div>
+      <div class="logo-card"><img src="logo-spotify.webp" alt="Spotify" loading="lazy" /></div>
+      <div class="logo-card"><img src="logo-primevideo.webp" alt="Prime Video" loading="lazy" /></div>
+      <div class="logo-card"><img src="logo-youtube.webp" alt="YouTube Premium" loading="lazy" /></div>
+      <div class="logo-card"><img src="logo-xbox.webp" alt="Xbox Game Pass" loading="lazy" /></div>
+      <div class="logo-card"><img src="logo-canva.webp" alt="Canva Pro" loading="lazy" /></div>
+    </div>
+  </div>
+</section>
+
+<section id="beneficios">
+  <div class="container">
+    <h2 class="section-title">Feito para brasileiros nos EUA</h2>
+    <p class="section-sub">Especialmente para quem mora na Georgia e em outros estados, sente saudade do Brasil e quer tudo funcionando redondo.</p>
+    <div class="benefits">
+      <div class="benefit">
+        <h3>TV brasileira sem travar</h3>
+        <p>Canais abertos e fechados do Brasil, futebol, novelas e jornal, com estabilidade até nos dias de jogo.</p>
+      </div>
+      <div class="benefit">
+        <h3>Streaming e música em conta</h3>
+        <p>Principais plataformas de filmes, séries e música por valores bem menores do que assinar direto.</p>
+      </div>
+      <div class="benefit">
+        <h3>As melhores IAs do mundo</h3>
+        <p>Planos com Perplexity, ChatGPT, Gemini e outros, para você trabalhar, estudar e organizar sua rotina.</p>
+      </div>
+      <div class="benefit">
+        <h3>Suporte em português</h3>
+        <p>Atendimento direto comigo pelo WhatsApp, entendendo sua realidade de brasileiro na Georgia e outros estados.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="planos">
+  <div class="container">
+    <h2 class="section-title">Planos FlowPlay</h2>
+    <p class="section-sub">Clique no plano que quiser para falar comigo no WhatsApp e ativar na hora.</p>
+    <div class="plans">
+
+      <div class="plan">
+        <span class="plan-badge">Mais escolhido</span>
+        <h3>IPTV Premium</h3>
+        <div class="price">$15 <span class="per">/ mês</span></div>
+        <div class="per">$150 / ano (promo no anual)</div>
+        <ul>
+          <li>TV aberta e fechada do Brasil</li>
+          <li>Esportes, Premiere e PPV</li>
+          <li>Filmes e séries em um só app</li>
+          <li>Funciona em Smart TV, TV Box, celular e tablet</li>
+        </ul>
+        <a class="btn-plan" href="https://wa.me/message/5RENBQQEMGWTH1?text=Tenho%20interesse%20no%20plano%20IPTV%20Premium" target="_blank" rel="noopener">
+          Quero esse plano
+        </a>
+      </div>
+
+      <div class="plan">
+        <h3>Pacote IA PRO</h3>
+        <div class="price">a partir de $10 <span class="per">/ mês</span></div>
+        <ul>
+          <li>Perplexity PRO com vários modelos de IA</li>
+          <li>ChatGPT Plus, Gemini Pro e mais</li>
+          <li>Perfeito para estudos, trabalho e negócios</li>
+          <li>Ajuda para configurar e começar a usar</li>
+        </ul>
+        <a class="btn-plan" href="https://wa.me/message/5RENBQQEMGWTH1?text=Quero%20informa%C3%A7%C3%B5es%20sobre%20os%20planos%20de%20IA" target="_blank" rel="noopener">
+          Falar sobre planos de IA
+        </a>
+      </div>
+
+      <div class="plan">
+        <h3>Streaming & Música</h3>
+        <div class="price">a partir de $6 <span class="per">/ mês</span></div>
+        <ul>
+          <li>Spotify Premium</li>
+          <li>Prime Video + Amazon Music</li>
+          <li>YouTube Premium + YouTube Kids</li>
+          <li>Combos especiais sob medida</li>
+        </ul>
+        <a class="btn-plan" href="https://wa.me/message/5RENBQQEMGWTH1?text=Quero%20um%20combo%20de%20streaming%20e%20m%C3%BAsica" target="_blank" rel="noopener">
+          Montar meu combo
+        </a>
+      </div>
+
+      <div class="plan">
+        <h3>Games & Design</h3>
+        <div class="price">$15 <span class="per">/ mês</span></div>
+        <ul>
+          <li>Xbox Game Pass Ultimate</li>
+          <li>Canva Pro para seus designs</li>
+          <li>Perfeito para criadores e gamers</li>
+          <li>Ajuda para instalar e usar</li>
+        </ul>
+        <a class="btn-plan" href="https://wa.me/message/5RENBQQEMGWTH1?text=Tenho%20interesse%20no%20plano%20Games%20%26%20Design" target="_blank" rel="noopener">
+          Quero jogar e criar
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="depoimentos">
+  <div class="container">
+    <h2 class="section-title">Depoimentos de brasileiros nos EUA</h2>
+    <p class="section-sub">Histórias reais de clientes que moram na Georgia e em outros estados.</p>
+    <div class="testimonials">
+      <div class="testimonial">
+        “Depois que assinei o IPTV com a FlowPlay, voltei a assistir Globo e futebol como se estivesse na sala da minha mãe em Minas. Atendimento super rápido e imagem perfeita.”
+        <strong>Mariana S. • Marietta, GA</strong>
+      </div>
+      <div class="testimonial">
+        “Uso os planos de IA para trabalho e faculdade. Ele me ajudou a configurar tudo, tirou todas as dúvidas pelo WhatsApp e hoje economizo tempo todo dia.”
+        <strong>Lucas A. • Atlanta, GA</strong>
+      </div>
+      <div class="testimonial">
+        “Fechamos combo com YouTube Premium, Spotify e Game Pass para a família. Pagamos bem menos do que pagaríamos em dólar direto. Recomendo demais.”
+        <strong>Família Souza • Orlando, FL</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container faq">
+    <h2 class="section-title">Dúvidas frequentes</h2>
+    <div class="faq-item">
+      <h3>O site funciona bem no celular?</h3>
+      <p>Sim. Todo o layout foi pensado primeiro para smartphone e depois adaptado para tablet e computador, assim você navega com conforto em qualquer tela.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Quanto tempo o serviço leva para ativar?</h3>
+      <p>Na maioria dos casos, o acesso é liberado poucos minutos após a confirmação do pagamento. Você recebe todas as instruções passo a passo pelo WhatsApp.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Como faço para assinar?</h3>
+      <p>Clique em qualquer botão de WhatsApp, fale comigo, escolhemos o melhor plano para você e libero o acesso na sequência.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span>©️ FlowPlay · Serviços de TV, Streaming, Games e IA para brasileiros na Georgia e em todo os EUA.</span>
+    <span>Atendimento via WhatsApp, horário flexível.</span>
+  </div>
+</footer>
+
+<a class="whatsapp-floating" href="https://wa.me/message/5RENBQQEMGWTH1?text=Vim%20pelo%20site%20da%20FlowPlay%20e%20quero%20tirar%20uma%20d%C3%BAvida" target="_blank" rel="noopener">
+  WhatsApp →
+</a>
+
+</body>
+</html>
+
